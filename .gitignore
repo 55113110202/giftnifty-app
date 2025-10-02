@@ -1,0 +1,48 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+backend/venv/
+backend/__pycache__/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+frontend/.env.local
+
+# Build outputs
+frontend/.next/
+frontend/out/
+frontend/build/
+
+# Logs
+*.log
+npm-debug.log*
+backend/*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Python
+*.pyc
+*.pyo
+*.pyd
+__pycache__/
+
+# Deployment files
+droplet-ip.txt
+*.ps1
+setup-*.sh
+deploy-*.sh
+install-*.sh
+
+# SSH keys
+*.rsa
+*.rsa.pub
